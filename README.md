@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Software Installation Request ServiceNow
 
 A ServiceNow-based solution that automates licensed software installation requests through the Service Catalog, approval workflows, fulfillment tasks, and request tracking.
@@ -55,3 +56,11 @@ The repository is organized into the following project phases:
 ## Project Outcome
 
 The solution standardizes licensed software installation requests, improves request visibility, reduces manual coordination, and provides a structured approval and fulfillment process.
+=======
+# Incident Lifecycle Automation in ServiceNow
+
+This repository is being prepared as a copy of the source project:
+https://github.com/harshanavasana/Incident-Lifecycle-Automation-in-ServiceNow
+
+Note: This is a source pointer only; the complete repository contents and Git history have not been transferred.
+>>>>>>> e2f78fe905b61187c32496bb21d70d1c51e6cdc8
